@@ -19,13 +19,13 @@ RF_PhotoFinder
 
 # Etape 5 : Extraction de la dataset et positionnement du conteneu de la dataset sur le format suivant :
 
-> input
->     |-Images
->     |   |-0.jpg
->     |   |-2.jpg
->     |   ..
->     |   ..
->     |- Fashion Dataset.csv
+> > input
+> >     |-Images
+> >     |   |-0.jpg
+> >     |   |-2.jpg
+> >     |   ..
+> >     |   ..
+> >     |- Fashion Dataset.csv
 
 # Etape 6 : Creation de la table de notre dataset dans notre base de donnée LanceDB
 
