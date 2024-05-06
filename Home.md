@@ -10,7 +10,7 @@ pip install -r requirements.txt
 
 # Etape 3 : Création d'un dossier input à la racine du projet
 RF_PhotoFinder 
-             > > > > >  |------ / assets 
+             >   |------ / assets 
 > > > > >               |------ / src 
 > > > > >               |------ / input
 
