@@ -10,9 +10,9 @@ pip install -r requirements.txt
 
 # Etape 3 : Création d'un dossier input à la racine du projet
 RF_PhotoFinder 
-             >   |------ / assets 
-> > > > >               |------ / src 
-> > > > >               |------ / input
+> > > > > |------ / assets 
+> > > > > |------ / src 
+> > > > > |------ / input
 
 # Etape 4 : Téléchargement de la dataset au lien suivant : 
  https://www.kaggle.com/datasets/hiteshsuthar101/myntra-fashion-product-dataset/data
